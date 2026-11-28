@@ -471,7 +471,7 @@
     '    <p class="fm-section-sub">Mentoring with P3 isn\'t just volunteering. It\'s building a bridge between your experience and a student\'s potential.</p>',
     '    <div class="fm-why-grid">',
 
-    '      <div class="fm-why-card"><div class="fm-why-card-img"><img src="' + img.newMentor + '" alt="A P3 mentor with a student"></div><div class="fm-why-card-body"><h3>AI Smart Matching</h3><p>Students choose you by your industry, career journey, and mentoring strengths.</p></div></div>',
+    '      <div class="fm-why-card"><div class="fm-why-card-img"><img src="' + img.newMentor + '" alt="A P3 mentor with a student"></div><div class="fm-why-card-body"><h3>Smart Matching</h3><p>Students are matched with you by your field and the help they ask for.</p></div></div>',
 
     '      <div class="fm-why-card"><div class="fm-why-card-img"><img src="' + img.hospital + '" alt="A mentor recording a video answer"></div><div class="fm-why-card-body"><h3>Fits Your Schedule</h3><p>Mentees ask in text. You answer with a short video whenever it suits you.</p></div></div>',
 
@@ -504,7 +504,8 @@
     '</section>',
 
     /* ── FEATURES ── */
-    '<section class="fm-features" id="fm-features">',
+    /* hidden Nov 28 2026 (Thomas): hidden rather than deleted, so it returns in one edit (drop hidden and the inline style). */
+    '<section class="fm-features" id="fm-features" hidden style="display:none">',
     '  <div class="fm-container">',
     '    <div style="text-align:center; margin-bottom: 40px;">',
     '      <div class="fm-section-label">Mentor Features</div>',
@@ -525,7 +526,8 @@
     '</section>',
 
     /* ── NEW WEB PLATFORM — mentor workspace band ── */
-    '<section class="fm-milestones" id="fm-milestones">',
+    /* hidden Nov 28 2026 (Thomas): hidden rather than deleted, so it returns in one edit (drop hidden and the inline style). */
+    '<section class="fm-milestones" id="fm-milestones" hidden style="display:none">',
     '  <div class="fm-container">',
     '    <div class="fm-mi2-grid">',
     '      <div class="fm-mi2-copy">',
