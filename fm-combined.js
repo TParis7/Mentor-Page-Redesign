@@ -560,8 +560,8 @@
     '  <div class="fm-gallery-track">' + galleryHtml + '</div>',
     '</section>',
 
-    /* ── CTA ── */
-    '<section class="fm-cta-section">',
+    /* ── CTA ── hidden Nov 28 2026 (Thomas): hidden rather than deleted, so it returns in one edit (drop hidden and the inline style). */
+    '<section class="fm-cta-section" hidden style="display:none">',
     '  <div class="fm-container">',
     '    <h2>Your next chapter starts <em style="font-style:normal;color:#ff6b6b">here.</em></h2>',
     '    <p>Open doors for ambitious students who need your experience, guidance, and support. Becoming a mentor starts with the free P3 app.</p>',
