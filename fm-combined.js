@@ -688,6 +688,11 @@
 
       /* For Institutions leads to the Enterprise overview (Sep 9 2026); /partner is being retired */
       footer.querySelectorAll('a[href*="/partner"]').forEach(function (a) { a.href = 'https://enterprise.pulseofp3.org/overview'; });
+      /* Annual Report opens the 2026 report in a new tab (Nov 28 2026); Webflow's footer still links the 2025 PDF */
+      footer.querySelectorAll('a').forEach(function (a) {
+        if (!/^Annual Report/i.test((a.textContent || '').trim())) return;
+        a.href = 'https://drive.google.com/file/d/1Z4Ut00CNDaDnOla9-gCBinfzL8AKMzG2/view?usp=drive_link'; a.target = '_blank'; a.rel = 'noopener';
+      });
 
       /* Add missing CONNECT links (YouTube, Donate) and remove email */
       var connectLinks = footer.querySelectorAll('a');
